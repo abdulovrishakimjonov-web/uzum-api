@@ -3,6 +3,7 @@ import { Outlet } from 'react-router-dom'
 import Header from '../header'
 import About from '../../pages/about'
 import Hero from '../header/Hero'
+import Footer from '../header/Footer'
 
 const MainLeyout = () => {
   return (
@@ -10,7 +11,7 @@ const MainLeyout = () => {
 
     <Header/>
     <Hero/>
-
+    <Footer/>
     <Outlet/>
 
     </>
